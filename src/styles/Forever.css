@@ -1,0 +1,335 @@
+.forever-page {
+  min-height: 100svh;
+  width: 100%;
+
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 50px 20px;
+
+  background:
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(255, 75, 120, 0.16),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 15% 80%,
+      rgba(160, 55, 255, 0.1),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(255, 90, 130, 0.08),
+      transparent 28%
+    ),
+    #10080d;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.forever-content {
+  width: min(650px, 100%);
+
+  position: relative;
+  z-index: 10;
+
+  text-align: center;
+}
+
+/* =========================
+   SPARKLE
+========================= */
+
+.forever-sparkle {
+  width: 48px;
+  height: 48px;
+
+  margin: 0 auto 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffd1dc;
+
+  opacity: 0.8;
+}
+
+/* =========================
+   MAIN HEART
+========================= */
+
+.forever-heart {
+  width: 125px;
+  height: 125px;
+
+  margin: 0 auto 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: #ff7897;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(255, 120, 151, 0.14),
+      rgba(255, 120, 151, 0.035)
+    );
+
+  border: 1px solid rgba(255, 120, 151, 0.25);
+
+  box-shadow:
+    0 0 35px rgba(255, 70, 115, 0.18),
+    0 0 90px rgba(255, 70, 115, 0.1),
+    inset 0 0 30px rgba(255, 255, 255, 0.03);
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.forever-small {
+  color: #d3a5b1;
+
+  font-size: 16px;
+
+  font-style: italic;
+
+  margin-bottom: 10px;
+}
+
+.forever-content h1 {
+  color: #fff2f5;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: clamp(58px, 10vw, 95px);
+
+  line-height: 0.98;
+
+  font-weight: 400;
+
+  letter-spacing: -3px;
+}
+
+.forever-content h1 span {
+  color: #ff7897;
+
+  font-style: italic;
+}
+
+/* =========================
+   DIVIDER
+========================= */
+
+.forever-line {
+  height: 1px;
+
+  margin: 30px auto;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #ff7897,
+      transparent
+    );
+}
+
+/* =========================
+   MESSAGE
+========================= */
+
+.forever-message {
+  color: #b99da5;
+
+  font-size: 15px;
+
+  line-height: 1.9;
+}
+
+.forever-final {
+  margin-top: 25px;
+
+  color: #d9b1bc;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: 16px;
+
+  font-style: italic;
+}
+
+/* =========================
+   RESTART
+========================= */
+
+.restart-button {
+  margin-top: 35px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 11px 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 50px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: #a98d96;
+
+  cursor: pointer;
+
+  font-size: 12px;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.restart-button:hover {
+  color: #ff9ab0;
+
+  border-color: rgba(255, 120, 151, 0.3);
+
+  background: rgba(255, 120, 151, 0.06);
+}
+
+/* =========================
+   CELEBRATION HEARTS
+========================= */
+
+.celebration-hearts {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  width: 1px;
+  height: 1px;
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+.celebration-hearts span {
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  color: #ff7897;
+
+  font-size: 24px;
+
+  text-shadow:
+    0 0 10px rgba(255, 120, 151, 0.8),
+    0 0 25px rgba(255, 120, 151, 0.4);
+}
+
+/* =========================
+   BACKGROUND GLOWS
+========================= */
+
+.forever-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(100px);
+}
+
+.forever-glow-one {
+  width: 300px;
+  height: 300px;
+
+  left: -150px;
+  top: 10%;
+
+  background: rgba(255, 50, 100, 0.1);
+}
+
+.forever-glow-two {
+  width: 350px;
+  height: 350px;
+
+  right: -180px;
+  bottom: -120px;
+
+  background: rgba(157, 50, 255, 0.1);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .forever-page {
+    padding: 35px 18px;
+  }
+
+  .forever-sparkle {
+    width: 40px;
+    height: 40px;
+
+    margin-bottom: 15px;
+  }
+
+  .forever-heart {
+    width: 95px;
+    height: 95px;
+
+    margin-bottom: 25px;
+  }
+
+  .forever-content h1 {
+    font-size: clamp(55px, 17vw, 75px);
+
+    letter-spacing: -2px;
+  }
+
+  .forever-small {
+    font-size: 15px;
+  }
+
+  .forever-message {
+    font-size: 13px;
+
+    line-height: 1.8;
+  }
+
+  .forever-final {
+    font-size: 14px;
+  }
+
+  .restart-button {
+    margin-top: 30px;
+  }
+}

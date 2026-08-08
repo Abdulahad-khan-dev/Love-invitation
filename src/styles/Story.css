@@ -1,0 +1,490 @@
+.story-page {
+  min-height: 100svh;
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 10% 15%,
+      rgba(255, 91, 132, 0.12),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 90% 60%,
+      rgba(167, 76, 255, 0.1),
+      transparent 30%
+    ),
+    #10080d;
+
+  color: #fff;
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.story-glow {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(100px);
+}
+
+.story-glow-one {
+  width: 250px;
+  height: 250px;
+
+  top: 10%;
+  left: -150px;
+
+  background: rgba(255, 71, 111, 0.1);
+}
+
+.story-glow-two {
+  width: 300px;
+  height: 300px;
+
+  right: -170px;
+  top: 55%;
+
+  background: rgba(151, 65, 255, 0.08);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.story-hero {
+  min-height: 100svh;
+
+  padding: 100px 20px 70px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  position: relative;
+  z-index: 4;
+}
+
+.story-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 15px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: #ddb3be;
+
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  backdrop-filter: blur(10px);
+}
+
+.story-heart {
+  width: 65px;
+  height: 65px;
+
+  margin: 30px 0 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ff7897;
+
+  border-radius: 50%;
+
+  background: rgba(255, 91, 132, 0.08);
+
+  border: 1px solid rgba(255, 120, 151, 0.2);
+
+  box-shadow:
+    0 0 35px rgba(255, 81, 122, 0.15);
+}
+
+.story-hero h1 {
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: clamp(42px, 7vw, 72px);
+
+  line-height: 1.08;
+
+  font-weight: 400;
+
+  letter-spacing: -2px;
+
+  color: #fff3f5;
+}
+
+.story-hero h1 span {
+  color: #ff7897;
+  font-style: italic;
+}
+
+.story-intro {
+  margin-top: 28px;
+
+  color: #b99da5;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+.scroll-hint {
+  margin-top: 55px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 8px;
+
+  color: #9d8189;
+
+  font-size: 11px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 2px;
+}
+
+/* =========================
+   MOMENTS
+========================= */
+
+.moments-section {
+  width: min(1000px, 100%);
+
+  margin: auto;
+
+  padding: 70px 30px 150px;
+
+  position: relative;
+  z-index: 4;
+}
+
+.story-line {
+  position: absolute;
+
+  left: 50%;
+  top: 0;
+  bottom: 0;
+
+  width: 1px;
+
+  background:
+    linear-gradient(
+      to bottom,
+      transparent,
+      rgba(255, 120, 151, 0.4),
+      rgba(255, 120, 151, 0.4),
+      transparent
+    );
+
+  transform: translateX(-50%);
+}
+
+.moment-card {
+  width: 45%;
+
+  position: relative;
+
+  margin-bottom: 120px;
+
+  padding: 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.left-card {
+  margin-right: auto;
+}
+
+.right-card {
+  margin-left: auto;
+}
+
+.moment-number {
+  position: absolute;
+
+  top: 25px;
+  right: 25px;
+
+  color: rgba(255, 120, 151, 0.4);
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+}
+
+.moment-content {
+  position: relative;
+}
+
+.moment-icon {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  border-radius: 50%;
+
+  color: #ff7897;
+
+  background: rgba(255, 91, 132, 0.08);
+
+  font-size: 20px;
+}
+
+.moment-content h2 {
+  margin-bottom: 12px;
+
+  color: #fff1f4;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: 28px;
+
+  font-weight: 400;
+}
+
+.moment-content p {
+  color: #b79ba3;
+
+  font-size: 14px;
+
+  line-height: 1.9;
+}
+
+/* =========================
+   ENDING
+========================= */
+
+.story-ending {
+  min-height: 70vh;
+
+  padding: 80px 20px 120px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  position: relative;
+  z-index: 4;
+}
+
+.ending-heart {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 25px;
+
+  color: #ff7897;
+
+  border-radius: 50%;
+
+  background: rgba(255, 91, 132, 0.08);
+
+  box-shadow:
+    0 0 35px rgba(255, 81, 122, 0.15);
+}
+
+.story-ending > p {
+  color: #c19da9;
+
+  font-style: italic;
+
+  font-size: 16px;
+
+  margin-bottom: 12px;
+}
+
+.story-ending h2 {
+  color: #fff1f4;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: clamp(40px, 7vw, 65px);
+
+  line-height: 1.1;
+
+  font-weight: 400;
+
+  letter-spacing: -1.5px;
+}
+
+.story-ending h2 span {
+  color: #ff7897;
+  font-style: italic;
+}
+
+.story-next-button {
+  margin-top: 38px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 14px 22px;
+
+  border: 1px solid rgba(255, 120, 151, 0.25);
+
+  border-radius: 50px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  color: #f4dce2;
+
+  cursor: pointer;
+
+  font-size: 13px;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.story-next-button:hover {
+  background: rgba(255, 91, 132, 0.1);
+
+  border-color: rgba(255, 120, 151, 0.45);
+
+  transform: translateY(-3px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 800px) {
+  .moments-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .moment-card {
+    width: 46%;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 650px) {
+  .story-hero {
+    min-height: 100svh;
+
+    padding: 80px 20px 60px;
+  }
+
+  .story-hero h1 {
+    font-size: clamp(39px, 12vw, 55px);
+
+    letter-spacing: -1px;
+  }
+
+  .story-intro {
+    font-size: 13px;
+  }
+
+  .moments-section {
+    padding: 40px 20px 100px;
+  }
+
+  .story-line {
+    left: 15px;
+  }
+
+  .moment-card,
+  .left-card,
+  .right-card {
+    width: calc(100% - 25px);
+
+    margin-left: 25px;
+    margin-right: 0;
+
+    margin-bottom: 60px;
+
+    padding: 25px;
+  }
+
+  .moment-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 9px;
+    height: 9px;
+
+    left: -30px;
+    top: 35px;
+
+    border-radius: 50%;
+
+    background: #ff7897;
+
+    box-shadow:
+      0 0 15px rgba(255, 120, 151, 0.7);
+  }
+
+  .moment-content h2 {
+    font-size: 25px;
+  }
+
+  .moment-content p {
+    font-size: 13px;
+  }
+
+  .story-ending {
+    min-height: 65vh;
+
+    padding: 60px 20px 100px;
+  }
+
+  .story-ending h2 {
+    font-size: clamp(38px, 11vw, 52px);
+  }
+}

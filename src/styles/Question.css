@@ -1,0 +1,315 @@
+.question-page {
+  min-height: 100svh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  background:
+    radial-gradient(
+      circle at 25% 25%,
+      rgba(255, 72, 117, 0.17),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 75% 75%,
+      rgba(173, 62, 255, 0.12),
+      transparent 32%
+    ),
+    #10080d;
+}
+
+.question-content {
+  width: min(650px, 100%);
+  position: relative;
+  z-index: 5;
+
+  text-align: center;
+}
+
+.question-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 9px 16px;
+
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 50px;
+
+  color: #e5b8c4;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  backdrop-filter: blur(10px);
+}
+
+.question-heart {
+  width: 95px;
+  height: 95px;
+
+  margin: 35px auto 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: #ff7897;
+
+  background: rgba(255, 87, 127, 0.08);
+
+  border: 1px solid rgba(255, 120, 151, 0.22);
+
+  box-shadow:
+    0 0 50px rgba(255, 70, 115, 0.18);
+}
+
+.question-small {
+  color: #c49ba7;
+
+  font-family: "Playfair Display", Georgia, serif;
+
+  font-style: italic;
+
+  font-size: 19px;
+
+  margin-bottom: 5px;
+}
+
+.question-content h1 {
+  color: #fff2f5;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: clamp(55px, 10vw, 92px);
+
+  line-height: 0.98;
+
+  font-weight: 400;
+
+  letter-spacing: -3px;
+}
+
+.question-content h1 span {
+  color: #ff7897;
+  font-style: italic;
+}
+
+.question-description {
+  margin-top: 28px;
+
+  color: #b99da5;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+.question-buttons {
+  margin-top: 35px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 13px;
+}
+
+.yes-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-width: 170px;
+
+  padding: 15px 25px;
+
+  border: none;
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ed5d80,
+      #a83d63
+    );
+
+  box-shadow:
+    0 12px 35px rgba(220, 75, 112, 0.3);
+}
+
+.maybe-button {
+  padding: 12px 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 50px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: #a98d96;
+
+  cursor: pointer;
+
+  font-size: 12px;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.maybe-button:hover {
+  background: rgba(255, 255, 255, 0.07);
+
+  color: #d8bdc4;
+}
+
+.question-note {
+  margin-top: 35px;
+
+  color: #a3868f;
+
+  font-size: 11px;
+
+  line-height: 1.7;
+}
+
+.question-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(100px);
+}
+
+.question-glow-one {
+  width: 280px;
+  height: 280px;
+
+  top: -130px;
+  left: -100px;
+
+  background: rgba(255, 61, 105, 0.12);
+}
+
+.question-glow-two {
+  width: 300px;
+  height: 300px;
+
+  right: -140px;
+  bottom: -150px;
+
+  background: rgba(154, 58, 255, 0.1);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .question-page {
+    padding: 25px 18px;
+  }
+
+  .question-label {
+    padding: 8px 13px;
+    font-size: 9px;
+  }
+
+  .question-heart {
+    width: 78px;
+    height: 78px;
+
+    margin-top: 30px;
+  }
+
+  .question-small {
+    font-size: 17px;
+  }
+
+  .question-content h1 {
+    font-size: clamp(52px, 17vw, 72px);
+
+    letter-spacing: -2px;
+  }
+
+  .question-description {
+    font-size: 13px;
+  }
+
+  .yes-button {
+    min-width: 160px;
+  }
+}
+/* =========================
+   NO BUTTON
+========================= */
+
+.no-button {
+  padding: 12px 25px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: #a98d96;
+
+  cursor: pointer;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  transition:
+    left 0.25s ease,
+    top 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease;
+
+  z-index: 20;
+}
+
+.no-button:hover {
+  color: #ff7897;
+
+  border-color: rgba(255, 120, 151, 0.35);
+
+  background: rgba(255, 120, 151, 0.06);
+}
+
+.no-button:active {
+  transform: scale(0.92);
+}
+
+@media (max-width: 600px) {
+  .no-button {
+    padding: 11px 22px;
+    font-size: 12px;
+  }
+}
